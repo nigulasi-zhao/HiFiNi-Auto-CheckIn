@@ -4,7 +4,6 @@ on:
   workflow_dispatch:  # 支持手动触发
   schedule:
     - cron: "0 16 * * 6"  # 每周日北京时间 00:00 (UTC 周六 16:00)
-
 jobs:
   cleanup:
     runs-on: ubuntu-latest
